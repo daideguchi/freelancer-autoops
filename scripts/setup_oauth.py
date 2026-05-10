@@ -18,7 +18,7 @@ def authenticate():
     """
     creds = None
     token_path = os.path.join(os.path.dirname(__file__), 'token.pickle')
-    secrets_path = os.path.join(os.path.dirname(__file__), 'client_secret.json')
+    secrets_path = '/Users/dd/000_AI組織/.個人フォルダ/機密/freelancer_google_sheets_client_secret.json'
     
     if os.path.exists(token_path):
         with open(token_path, 'rb') as token:

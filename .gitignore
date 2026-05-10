@@ -3,6 +3,8 @@ client_secret.json
 token.pickle
 configs/freelancer.env
 .env
+*.secret.json
+*.pickle
 
 # Python
 __pycache__/
