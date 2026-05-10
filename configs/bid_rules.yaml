@@ -1,0 +1,67 @@
+# Freelancer AutoOps - Bidルール設定
+
+# 自動Bid許可条件
+auto_bid_conditions:
+  budget:
+    min_usd: 50
+  
+  client:
+    require_verified_payment: true
+    min_rating: 4.5
+    allow_new_clients: true  # 新規でも文章がまともならOK
+  
+  project:
+    require_clear_deliverables: true
+    require_skill_match: true
+    max_hours: 72
+  
+  bid:
+    allow_paid_bid_options: false  # 有料Bidオプションはデフォルト禁止
+    min_hourly_rate_after_fees: 15  # 手数料込み時給
+
+# 自動Bid禁止条件
+auto_bid_prohibitions:
+  prohibited_keywords:
+    - "guaranteed ranking"
+    - "100% indexed"
+    - "guaranteed #1"
+    - "instant indexing"
+    - "account creation"
+    - "payment circumvention"
+    - "identity verification bypass"
+    - "spam"
+    - "fake reviews"
+    - "illegal"
+  
+  client_red_flags:
+    - aggressive_tone
+    - command_style
+    - history_of_disputes
+  
+  budget_red_flags:
+    - too_low_hourly_rate  # 時給$10未満
+    - unclear_payment_terms
+
+# 初期運用ポリシー
+initial_operation_policy:
+  manual_bid_count_before_auto: 10  # 最初の10件は手動Bid
+  require_human_review: true  # 初期は人間レビュー必須
+  auto_bid_enabled: false  # 初期は自動Bid無効
+
+# Bid金額計算ルール
+bid_pricing:
+  fee_rate: 0.15  # Freelancer手数料15%
+  margin_rate: 0.20  # 利益マージン20%
+  min_profit_usd: 10  # 最低利益$10
+
+# 推奨納期
+delivery_timeframes:
+  simple_tasks: 24  # 時間
+  medium_tasks: 48
+  complex_tasks: 72
+
+# Bid送信レート制限
+rate_limits:
+  bids_per_hour: 5
+  bids_per_day: 20
+  cooldown_between_bids_minutes: 5

@@ -1,0 +1,94 @@
+# Freelancer AutoOps - スコアリングルール設定
+
+# スコアリング軸の重み
+weights:
+  technical_fit: 0.30
+  ai_executability: 0.25
+  budget_quality: 0.15
+  client_quality: 0.10
+  requirement_clarity: 0.10
+  risk_level: 0.05
+  delivery_feasibility: 0.05
+
+# クラス分け閾値
+class_thresholds:
+  A: 8.0
+  B: 6.0
+  C: 4.0
+
+# Dクラス即時除外ルール
+d_class_exclusions:
+  prohibited_keywords:
+    - "guaranteed ranking"
+    - "100% indexed"
+    - "guaranteed #1"
+    - "instant indexing"
+    - "account creation"
+    - "payment circumvention"
+    - "identity verification bypass"
+    - "spam"
+    - "fake reviews"
+    - "illegal"
+  
+  prohibited_categories:
+    - account_creation
+    - payment_bypass
+    - spam_sending
+    - review_manipulation
+    - illegal_activities
+
+# 予算閾値（USD）
+budget_thresholds:
+  min_budget: 30
+  min_hourly_rate: 10
+  preferred_hourly_rate: 20
+
+# クライアント品質閾値
+client_thresholds:
+  min_rating: 3.5
+  preferred_rating: 4.5
+  require_verified_payment: true
+
+# ターゲットスキル
+target_skills:
+  primary:
+    - hugo
+    - wordpress
+    - google search console
+    - sitemap
+    - robots.txt
+    - seo
+    - python
+    - google sheets
+    - html
+    - css
+  
+  secondary:
+    - shopify
+    - javascript
+    - automation
+    - data entry
+    - research
+
+# 納期実現性（時間）
+delivery_thresholds:
+  max_hours_for_score_10: 3
+  max_hours_for_score_8: 6
+  max_hours_for_score_6: 12
+  max_hours_for_score_4: 40
+
+# AI実行可能性ボーナスポイント
+ai_executability_bonuses:
+  clear_deliverable: 3
+  minimal_external_dependency: 2
+  no_complex_decision: 2
+  no_design_adjustment: 2
+  rare_troubleshooting: 1
+
+# リスク減点
+risk_penalties:
+  guaranteed_claims: -5
+  aggressive_tone: -3
+  unclear_scope: -2
+  tight_deadline: -2
+  client_history_of_disputes: -3

@@ -1,0 +1,95 @@
+# Freelancer AutoOps - 案件フィルター条件
+
+# 案件検索クエリ
+search_queries:
+  primary:
+    - "hugo static site"
+    - "wordpress small fix"
+    - "google search console"
+    - "xml sitemap"
+    - "seo setup"
+    - "python automation"
+    - "google sheets automation"
+    - "data cleanup"
+    - "html css"
+    - "small website"
+  
+  secondary:
+    - "shopify product"
+    - "landing page fix"
+    - "virtual assistant japan"
+    - "research japan"
+
+# 検索フィルター条件
+search_filters:
+  project_status: "open"
+  payment_verified: true
+  min_budget: 30
+  max_budget: 500
+  job_types:
+    - "fixed price"
+  
+  exclude:
+    - "hourly"
+    - "full time"
+    - "long term"
+
+# クライアントフィルター
+client_filters:
+  min_rating: 4.0
+  require_verified_payment: true
+  exclude_clients_with_disputes: true
+
+# スキルフィルター
+skill_filters:
+  required_skills:
+    - hugo
+    - wordpress
+    - google search console
+    - python
+    - google sheets
+    - html
+    - css
+  
+  exclude_skills:
+    - "mobile app"
+    - "ios"
+    - "android"
+    - "blockchain"
+    - "machine learning"
+    - "complex backend"
+
+# 地域フィルター
+location_filters:
+  preferred_client_locations:
+    - "Japan"
+    - "United States"
+    - "United Kingdom"
+    - "Australia"
+    - "Canada"
+  
+  exclude_locations:
+    - ""
+
+# 言語フィルター
+language_filters:
+  preferred_languages:
+    - "English"
+    - "Japanese"
+  
+  require_english: true
+
+# 時間フィルター
+time_filters:
+  max_hours_per_project: 72
+  preferred_deadline_hours: 48
+
+# 競争フィルター
+competition_filters:
+  max_bids_per_project: 20
+  preferred_max_bids: 10
+
+# 更新頻度
+fetch_schedule:
+  interval_minutes: 30
+  max_projects_per_fetch: 50
